@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "observed_date": "2026-12-04",
+  "scope": "preliminary source and license identity review; no adoption authorization",
+  "sources": [
+    {
+      "repository": "wolffe/three.js-skills",
+      "revision": "ce0611bba33ca68d0967bb24682953a2df28eab3",
+      "license_path": "LICENSE",
+      "license_blob": "c83dc8544603c2b86e2898af9de059268f8eef46",
+      "declared_license": "MIT",
+      "disposition": "study_only",
+      "limitation": "WebGPU-only upstream; inspect dependencies and fallback strategy",
+      "execution_control_result": "NOT_VERIFIED",
+      "security_control_result": "NOT_VERIFIED",
+      "adoption_authorized": false
+    },
+    {
+      "repository": "calebrisc/blender-modeler",
+      "revision": "c8f245982108e2627972768d4311cbe172b58137",
+      "license_path": "LICENSE",
+      "license_blob": "8cf189f0464a45ebfe284bb8d6e8bc7cb071003c",
+      "declared_license": "MIT",
+      "disposition": "study_only",
+      "limitation": "Geometry and multiview methodology; runtime not observed",
+      "execution_control_result": "NOT_VERIFIED",
+      "security_control_result": "NOT_VERIFIED",
+      "adoption_authorized": false
+    },
+    {
+      "repository": "remiehneppo/blender-skills",
+      "revision": "d25db98be04bc46d77854e7da1bd8187dc982e43",
+      "license_path": "blender-mcp-server/LICENSE",
+      "license_blob": "112f7adcceb1f29c27a9fa8ba1981f0e5fb05e2e",
+      "declared_license": "AGPL-3.0-or-later",
+      "disposition": "hold",
+      "limitation": "Entire MCP server is AGPL; individual skill metadata declares MIT; no root LICENSE observed; segregate components",
+      "execution_control_result": "NOT_VERIFIED",
+      "security_control_result": "NOT_VERIFIED",
+      "adoption_authorized": false
+    },
+    {
+      "repository": "xinntao/Real-ESRGAN",
+      "revision": "a4abfb2979a7bbff3f69f58f58ae324608821e27",
+      "license_path": "LICENSE",
+      "license_blob": "552a1eeaf01f4e7077013ed3496600c608f35202",
+      "declared_license": "BSD-3-Clause",
+      "disposition": "study_only",
+      "limitation": "Weights, dependencies and model provenance separately unresolved",
+      "execution_control_result": "NOT_VERIFIED",
+      "security_control_result": "NOT_VERIFIED",
+      "adoption_authorized": false
+    },
+    {
+      "repository": "DepthAnything/Depth-Anything-V2",
+      "revision": "a561b849ebae10a6f5ef49e26c83cbbcd36c71bf",
+      "license_path": "LICENSE",
+      "license_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "declared_license": "Apache-2.0",
+      "disposition": "study_only",
+      "limitation": "Small model candidate; Base/Large/Giant noncommercial and excluded; verify exact weight digest",
+      "execution_control_result": "NOT_VERIFIED",
+      "security_control_result": "NOT_VERIFIED",
+      "adoption_authorized": false
+    },
+    {
+      "repository": "donmccurdy/glTF-Transform",
+      "revision": "8e2a94a2616d293c4b503d0fb6a4b42e6ec7c62f",
+      "license_path": "LICENSE.md",
+      "license_blob": "066192ec0b90d3f593a83fcb0a694c2055269087",
+      "declared_license": "MIT",
+      "disposition": "study_only",
+      "limitation": "Inspect optional codecs, native dependencies and visual fidelity",
+      "execution_control_result": "NOT_VERIFIED",
+      "security_control_result": "NOT_VERIFIED",
+      "adoption_authorized": false
+    },
+    {
+      "repository": "zeux/meshoptimizer",
+      "revision": "a225a5772c29aef9fc8c182791dcaba048817cf9",
+      "license_path": "LICENSE.md",
+      "license_blob": "468827f4b86ef754465396a9e163db25af406626",
+      "declared_license": "MIT",
+      "disposition": "study_only",
+      "limitation": "Inspect build, SIMD portability and quality loss",
+      "execution_control_result": "NOT_VERIFIED",
+      "security_control_result": "NOT_VERIFIED",
+      "adoption_authorized": false
+    }
+  ]
+}
