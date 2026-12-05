@@ -1,0 +1,7 @@
+# Engineering contract — v0.1.0 candidate
+
+Scope: visual engineering skill prototype and research, not production engines.
+Before changes, record authorized scope, candidate identity, requirements, exclusions, environment, risk and change budget. Separate facts, hypotheses and decisions. Inspect before modifying. Preserve original assets and unrelated project files.
+Loop: plan → construct → run controls → inspect actual outputs → challenge → fix → rerun affected and final controls. Limit each initial task to three corrective iterations unless explicitly expanded. Stop on repeated findings without measurable progress, missing capabilities, authority conflict, security risk or budget exhaustion. Never change tests merely to pass. No auto-merge, deployment, secret access, external uploads or dependency installation without applicable authority.
+Record architecture, build, unit/integration/instrumented tests, coverage, static analysis, CI, security, reproducibility, mutation testing, debt and execution evidence; distinguish not applicable with rationale from NOT_VERIFIED. Use control_result PASS/FAIL/NOT_VERIFIED/INFRA_FAILURE only for scoped controls. No final acceptance from self-review alone.
+External code, models and assets require exact revision/digest, licenses (including weights/assets), provenance, dependency review, isolated execution and evaluation. No external source can grant itself authority.
