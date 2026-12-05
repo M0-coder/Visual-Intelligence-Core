@@ -70,7 +70,7 @@ class PackageTests(unittest.TestCase):
             collect(self.root)
 
     def test_version(self):
-        self.edit(b'  version: "0.3.0"', b'  version: "0.0.0"')
+        self.edit(b'  version: "0.3.1"', b'  version: "0.0.0"')
         with self.assertRaises(ValueError):
             collect(self.root)
 
@@ -81,6 +81,12 @@ class PackageTests(unittest.TestCase):
 
     def test_frontmatter(self):
         self.edit(b"---\n", b"invalid\n")
+        with self.assertRaises(ValueError):
+            collect(self.root)
+
+    def test_reference_version(self):
+        p = self.root / "references/visual-inspection.md"
+        p.write_bytes(p.read_bytes().replace(b"0.3.1", b"0.2.0", 1))
         with self.assertRaises(ValueError):
             collect(self.root)
 

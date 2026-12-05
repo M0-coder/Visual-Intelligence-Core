@@ -1,4 +1,4 @@
-# Routing guide — experimental
+# Routing guide — 0.3.1 experimental
 
 | Intent | Prefer first | Alternative | Evidence |
 |---|---|---|---|
@@ -11,3 +11,5 @@
 | Optimize | Measure baseline first | LOD, compression, batching, resolution scaling | Same workload before/after, visual quality and resource metrics |
 
 Engine examples are candidates, not installed capabilities. Browser support and local execution must be probed. Technical architectural visualization is not structural engineering certification.
+
+Use scripts/runtime.py for conservative route suggestions. Discovery is not operational verification. Any route remains a plan until the requested operation has executed in the target context. An unavailable browser GPU is not proof of universal GPU incompatibility.

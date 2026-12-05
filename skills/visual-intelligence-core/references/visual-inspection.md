@@ -1,4 +1,4 @@
-# Visual inspection protocol — 0.2.0 experimental
+# Visual inspection protocol — 0.3.1 experimental
 
 Original project-specific workflow, not a bundled external engine. Reference-only research: see the pinned source register in the development repository. No external scripts are copied or installed.
 
@@ -16,3 +16,5 @@ Original project-specific workflow, not a bundled external engine. Reference-onl
 ## Admission
 - Pin external revision and license evidence. Check all transitive code, models, assets, network and execution permissions before enabling any adapter. Noncommercial weights are excluded from commercial candidates. Copyleft components remain on hold until obligations and architecture are reviewed.
 - Record control_result per claim. Missing runtime, missing measured output or unknown provenance stays NOT_VERIFIED. A successful render is not proof of performance or cross-platform support.
+
+For implementation tests, deliver the actual editable artifact, source, test cases, raw logs and SHA-256 manifest. Report unique control IDs and do not count a compound check twice. Measure performance in a defined environment and workload; a frame interval percentile is not average FPS. Report infrastructure errors separately.

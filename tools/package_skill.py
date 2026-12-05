@@ -6,9 +6,9 @@ import zipfile
 from pathlib import Path
 
 NAME = "visual-intelligence-core"
-VERSION = "0.3.0"
+VERSION = "0.3.1"
 FILES = ("SKILL.md", "references/activation.md", "references/routing.md",
-         "references/visual-inspection.md")
+         "references/visual-inspection.md", "scripts/runtime.py")
 
 
 def collect(root):
@@ -34,9 +34,13 @@ def collect(root):
     desc = re.findall(r"(?m)^description: (.+)$", header)
     if len(desc) != 1 or len(desc[0]) > 1024:
         raise ValueError("invalid description")
-    refs = re.findall(r"\]\((references/[^)]+)\)", s)
+    refs = re.findall(r"\]\(((?:references|scripts)/[^)]+)\)", s)
     if set(refs) != set(FILES[1:]):
         raise ValueError("reference mismatch")
+    for name in FILES[1:4]:
+        if VERSION not in data[name].decode("utf-8").splitlines()[0]:
+            raise ValueError("reference version mismatch")
+    compile(data["scripts/runtime.py"], "scripts/runtime.py", "exec")
     return data
 
 
