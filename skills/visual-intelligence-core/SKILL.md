@@ -2,12 +2,14 @@
 name: visual-intelligence-core
 description: Plan, create, inspect and optimize visual assets, image restoration, spatial depth, 3D models, architectural scenes, rendering, motion and UI graphics across web, desktop and mobile. Use for visual engineering and evidence-based comparison of graphical techniques.
 metadata:
-  version: "0.2.0"
+  version: "0.3.0"
   maturity: experimental
 ---
 # Visual Intelligence Core
 
 Experimental workflow only; no bundled graphics engines or certified runtime.
+
+For explicit activation and smoke tests, consult [activation protocol](references/activation.md).
 
 1. Identify requested artifact, intended usage, target platform, visual reference, quality and performance constraints, allowed changes and acceptance evidence. Preserve input assets.
 2. Inspect available tools and actual versions; distinguish available from unknown or missing. Never claim an engine ran without a log or artifact.
